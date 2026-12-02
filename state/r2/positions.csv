@@ -1,2 +1,2 @@
 track,symbol,timeframe,kind,direction,size,entry_date,entry_price,stop,target,bars_held,planned_entry_ref,planned_rr,fill_rr,risk_nominal,risk_actual,slippage_cost_entry
-chip,MTX,1d,zscore,long,0.05182018396165306,2026-11-27,39527.0,35667.5,47030.0,1,39455.0,2.0,1.944,10000.0,10000.0,5.18
+chip,MTX,1d,zscore,long,0.05182018396165306,2026-11-27,39527.0,35667.5,47030.0,2,39455.0,2.0,1.944,10000.0,10000.0,5.18
