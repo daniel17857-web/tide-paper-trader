@@ -15,3 +15,6 @@ date,track,symbol,kind,timeframe,reason
 2026-12-02T11:00:00+00:00,tech,AUDUSD,pullback,1h,stop_too_tight
 2026-12-02,chip,MTX,streak,1d,duplicate_symbol
 2026-12-03T00:00:00,tech,GBPUSD,breakout,1d,exposure_cap
+2026-12-03T15:00:00+00:00,tech,EURUSD,pullback,1h,stop_too_tight
+2026-12-03T15:00:00+00:00,tech,GBPUSD,pullback,1h,stop_too_tight
+2026-12-03T15:00:00+00:00,tech,AUDUSD,pullback,1h,stop_too_tight
