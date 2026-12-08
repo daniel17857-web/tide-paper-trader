@@ -28,3 +28,6 @@ date,track,symbol,kind,timeframe,reason
 2026-12-07T21:00:00+00:00,tech,USDJPY,pullback,1h,stop_too_tight
 2026-12-07T21:00:00+00:00,tech,GBPUSD,pullback,1h,stop_too_tight
 2026-12-07T21:00:00+00:00,tech,AUDUSD,pullback,1h,stop_too_tight
+2026-12-08T03:00:00+00:00,tech,EURUSD,pullback,1h,stop_too_tight
+2026-12-08T03:00:00+00:00,tech,USDJPY,pullback,1h,stop_too_tight
+2026-12-08T03:00:00+00:00,tech,GBPUSD,pullback,1h,stop_too_tight
