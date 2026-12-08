@@ -127,3 +127,11 @@ date,track,symbol,timeframe,kind,status,detail
 2026-12-08T20:00:00+00:00,tech,USDJPY,1h,pullback,stop_too_tight,ema=160.628996
 2026-12-08T20:00:00+00:00,tech,GBPUSD,1h,pullback,stop_too_tight,ema=1.300111
 2026-12-08T20:00:00+00:00,tech,AUDUSD,1h,pullback,stop_too_tight,ema=0.657768
+2026-12-07,chip,MTX,1d,resonance,metric,foreign_net=-96978.0;trust_net=97036.0;same_sign=0;foreign_delta=9710.0;trust_delta=-8500.0
+2026-12-07,chip,MTX,1d,zscore,metric,institution=foreign;z=1.041;threshold=2.0
+2026-12-07,chip,MTX,1d,zscore,metric,institution=trust;z=-0.023;threshold=2.0
+2026-12-08T00:00:00,tech,EURUSD,1d,momentum,metric,body_atr_ratio=0.019;threshold=1.5;trend=down;bull=1;close_vs_hh=-0.038173;close_vs_ll=0.007629
+2026-12-08T00:00:00,tech,USDJPY,1d,momentum,metric,body_atr_ratio=0.532;threshold=1.5;trend=up;bull=1;close_vs_hh=-0.417007;close_vs_ll=2.884995
+2026-12-08T00:00:00,tech,GBPUSD,1d,momentum,metric,body_atr_ratio=0.35;threshold=1.5;trend=down;bull=1;close_vs_hh=-0.044013;close_vs_ll=0.009923
+2026-12-08T00:00:00,tech,AUDUSD,1d,momentum,metric,body_atr_ratio=0.035;threshold=1.5;trend=down;bull=1;close_vs_hh=-0.034644;close_vs_ll=0.002807
+2026-12-07,chip,MTX,1d,streak,rr_below_min,days=5
