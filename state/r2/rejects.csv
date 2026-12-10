@@ -44,3 +44,4 @@ date,track,symbol,kind,timeframe,reason
 2026-12-09T23:00:00+00:00,tech,GBPUSD,pullback,1h,rr_below_min
 2026-12-09T23:00:00+00:00,tech,AUDUSD,pullback,1h,stop_too_tight
 2026-12-08,chip,MTX,streak,1d,rr_below_min
+2026-12-10T04:00:00+00:00,tech,AUDUSD,pullback,1h,stop_too_tight
