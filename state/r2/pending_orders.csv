@@ -1,1 +1,2 @@
 track,symbol,timeframe,kind,direction,signal_date,entry_ref,stop,target,rr,size
+tech,EURUSD,1d,breakout,short,2026-12-11T00:00:00,1.0780508518218994,1.0880363583564758,1.0580798387527466,2.0,30043.54350590047
