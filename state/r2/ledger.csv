@@ -1,0 +1,2 @@
+track,symbol,timeframe,kind,direction,size,entry_date,entry_price,exit_date,exit_price,exit_reason,r_multiple,pnl,stop,target,planned_entry_ref,planned_rr,fill_rr,risk_nominal,risk_actual,slippage_cost_entry,slippage_cost_exit,round
+tech,GBPUSD,1h,pullback,short,114673.03039149195,2026-12-10T05:00:00+00:00,1.303020272064209,2026-12-10T14:00:00+00:00,1.2981841564178467,target,1.8486,554.57,1.3056364059448242,1.2981841564178467,1.303152322769165,2.0,1.8486,300.0,300.0,22.93,0.0,2
