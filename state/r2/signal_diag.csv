@@ -202,3 +202,11 @@ date,track,symbol,timeframe,kind,status,detail
 2026-12-11,chip,MTX,1d,streak,rr_below_min,days=5
 2026-12-11T00:00:00,tech,EURUSD,1d,breakout,no_outcome,level=1.0781787633895874
 2026-12-11T00:00:00,tech,GBPUSD,1d,breakout,exposure_cap,level=1.291922926902771
+2026-12-11T22:00:00+00:00,tech,EURUSD,1h,momentum,metric,body_atr_ratio=0.195;threshold=1.5;trend=down;bull=1;close_vs_hh=-0.006089;close_vs_ll=0.002208
+2026-12-11T21:00:00+00:00,tech,USDJPY,1h,momentum,metric,body_atr_ratio=0.034;threshold=1.5;trend=up;bull=0;close_vs_hh=-0.339005;close_vs_ll=0.414001
+2026-12-11T22:00:00+00:00,tech,GBPUSD,1h,momentum,metric,body_atr_ratio=0.0;threshold=1.5;trend=down;bull=0;close_vs_hh=-0.005547;close_vs_ll=0.001999
+2026-12-11T23:00:00+00:00,tech,AUDUSD,1h,momentum,metric,body_atr_ratio=0.0;threshold=1.5;trend=up;bull=0;close_vs_hh=-0.001494;close_vs_ll=0.003811
+2026-12-11T22:00:00+00:00,tech,EURUSD,1h,pullback,stop_too_tight,ema=1.079623
+2026-12-11T21:00:00+00:00,tech,USDJPY,1h,pullback,exposure_cap,ema=161.345561
+2026-12-11T22:00:00+00:00,tech,GBPUSD,1h,pullback,stop_too_tight,ema=1.292836
+2026-12-11T23:00:00+00:00,tech,AUDUSD,1h,pullback,stop_too_tight,ema=0.652569
