@@ -53,3 +53,5 @@ date,track,symbol,kind,timeframe,reason
 2026-12-11T21:00:00+00:00,tech,USDJPY,pullback,1h,exposure_cap
 2026-12-11T22:00:00+00:00,tech,GBPUSD,pullback,1h,stop_too_tight
 2026-12-11T23:00:00+00:00,tech,AUDUSD,pullback,1h,stop_too_tight
+2026-12-11,chip,MTX,streak,1d,rr_below_min
+2026-12-11T00:00:00,tech,GBPUSD,breakout,1d,exposure_cap
