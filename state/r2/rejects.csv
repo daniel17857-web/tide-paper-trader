@@ -64,3 +64,6 @@ date,track,symbol,kind,timeframe,reason
 2026-12-14,chip,MTX,zscore,1d,exposure_cap
 2026-12-15T00:00:00,tech,GBPUSD,breakout,1d,exposure_cap
 2026-12-15T00:00:00,tech,AUDUSD,breakout,1d,exposure_cap
+2026-12-15T10:00:00+00:00,tech,EURUSD,pullback,1h,stop_too_tight
+2026-12-15T10:00:00+00:00,tech,USDJPY,pullback,1h,stop_too_tight
+2026-12-15T10:00:00+00:00,tech,GBPUSD,pullback,1h,stop_too_tight
