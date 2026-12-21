@@ -327,3 +327,11 @@ date,track,symbol,timeframe,kind,status,detail
 2026-12-21T17:00:00+00:00,tech,AUDUSD,1h,momentum,metric,body_atr_ratio=0.453;threshold=1.5;trend=up;bull=1;close_vs_hh=-0.000126;close_vs_ll=0.002895
 2026-12-21T17:00:00+00:00,tech,EURUSD,1h,pullback,stop_too_tight,ema=1.070062
 2026-12-21T17:00:00+00:00,tech,AUDUSD,1h,pullback,stop_too_tight,ema=0.648225
+2026-12-18,chip,MTX,1d,resonance,metric,foreign_net=-104631.0;trust_net=100549.0;same_sign=0;foreign_delta=-2696.0;trust_delta=773.0
+2026-12-18,chip,MTX,1d,zscore,metric,institution=foreign;z=-0.753;threshold=2.0
+2026-12-18,chip,MTX,1d,zscore,metric,institution=trust;z=0.545;threshold=2.0
+2026-12-21T00:00:00,tech,EURUSD,1d,momentum,metric,body_atr_ratio=0.541;threshold=1.5;trend=down;bull=1;close_vs_hh=-0.030631;close_vs_ll=0.003197
+2026-12-21T00:00:00,tech,USDJPY,1d,momentum,metric,body_atr_ratio=0.086;threshold=1.5;trend=up;bull=0;close_vs_hh=-0.617004;close_vs_ll=3.158997
+2026-12-21T00:00:00,tech,GBPUSD,1d,momentum,metric,body_atr_ratio=0.026;threshold=1.5;trend=down;bull=1;close_vs_hh=-0.037039;close_vs_ll=0.005184
+2026-12-21T00:00:00,tech,AUDUSD,1d,momentum,metric,body_atr_ratio=0.509;threshold=1.5;trend=down;bull=1;close_vs_hh=-0.019217;close_vs_ll=0.010365
+2026-12-18,chip,MTX,1d,streak,approved,days=5
