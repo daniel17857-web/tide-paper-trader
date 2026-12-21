@@ -93,3 +93,5 @@ date,track,symbol,kind,timeframe,reason
 2026-12-18T00:00:00,tech,USDJPY,pullback,1d,rr_below_min
 2026-12-18T18:00:00+00:00,tech,USDJPY,pullback,1h,rr_below_min
 2026-12-18T18:00:00+00:00,tech,GBPUSD,pullback,1h,rr_below_min
+2026-12-21T17:00:00+00:00,tech,EURUSD,pullback,1h,stop_too_tight
+2026-12-21T17:00:00+00:00,tech,AUDUSD,pullback,1h,stop_too_tight
