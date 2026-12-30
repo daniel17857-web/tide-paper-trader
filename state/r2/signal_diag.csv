@@ -484,3 +484,13 @@ date,track,symbol,timeframe,kind,status,detail
 2026-12-30T15:00:00+00:00,tech,EURUSD,1h,pullback,stop_too_tight,ema=1.0625
 2026-12-30T15:00:00+00:00,tech,USDJPY,1h,pullback,rr_below_min,ema=162.509252
 2026-12-30T15:00:00+00:00,tech,AUDUSD,1h,pullback,stop_too_tight,ema=0.649026
+2026-12-29,chip,MTX,1d,resonance,metric,foreign_net=-101994.0;trust_net=101311.0;same_sign=0;foreign_delta=-3362.0;trust_delta=2994.0
+2026-12-29,chip,MTX,1d,zscore,metric,institution=foreign;z=-0.033;threshold=2.0
+2026-12-29,chip,MTX,1d,zscore,metric,institution=trust;z=0.406;threshold=2.0
+2026-12-30T00:00:00,tech,EURUSD,1d,momentum,metric,body_atr_ratio=0.339;threshold=1.5;trend=down;bull=0;close_vs_hh=-0.028917;close_vs_ll=-0.003276
+2026-12-30T00:00:00,tech,USDJPY,1d,momentum,metric,body_atr_ratio=0.559;threshold=1.5;trend=up;bull=0;close_vs_hh=-0.546005;close_vs_ll=2.223999
+2026-12-30T00:00:00,tech,GBPUSD,1d,momentum,metric,body_atr_ratio=0.246;threshold=1.5;trend=down;bull=0;close_vs_hh=-0.033751;close_vs_ll=-0.000502
+2026-12-30T00:00:00,tech,AUDUSD,1d,momentum,metric,body_atr_ratio=0.428;threshold=1.5;trend=down;bull=0;close_vs_hh=-0.01658;close_vs_ll=0.009271
+2026-12-29,chip,MTX,1d,streak,exposure_cap,days=5
+2026-12-30T00:00:00,tech,EURUSD,1d,breakout,exposure_cap,level=1.0643960237503052
+2026-12-30T00:00:00,tech,GBPUSD,1d,breakout,exposure_cap,level=1.2721998691558838
